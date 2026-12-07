@@ -14,7 +14,7 @@ const { MongoClient, ServerApiVersion, ObjectId } = require('mongodb');
 
 
 const uri = process.env.MONGODB_URI;
-if (!uri) throw new Error('MONGODB_URI is required');
+if (!uri) throw new Error('Missing required MONGODB_URI');
 
 
 const client = new MongoClient(uri, {
